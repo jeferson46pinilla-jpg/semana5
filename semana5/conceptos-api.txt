@@ -1,0 +1,10 @@
+Qué hace esta ruta:
+Esta ruta permite obtener o registrar información relacionada con reportes dentro 
+de una aplicación. Dependiendo del método HTTP utilizado, puede servir para consultar
+ los reportes existentes (GET) o para crear un nuevo reporte (POST)
+
+Para qué podría servir en una aplicación comunitaria:
+Podría utilizarse para que los habitantes de una comunidad envíen reportes sobre 
+problemas como daños en las vías, fallas en el alumbrado público, acumulación de basura
+ o situaciones de seguridad. También permitiría que los administradores consulten y gestionen 
+ estos reportes de manera organizada

@@ -1,0 +1,8 @@
+Gracias a ellas, diferentes aplicaciones y sistemas pueden intercambiar datos
+ automáticamente. Por ejemplo, los ciudadanos pueden enviar reportes sobre problemas 
+ en su barrio desde una aplicación móvil. Esa información puede llegar directamente a una
+plataforma donde las autoridades la revisen y gestionen. También permiten enviar alertas sobre
+emergencias, eventos o situaciones importantes en tiempo real. Las APIs ayudan a mantener los 
+datos actualizados y accesibles para todos los usuarios autorizados. Además, facilitan la integración
+ entre distintas herramientas digitales utilizadas por la comunidad. Esto mejora la comunicación entre
+  ciudadanos y organizaciones. Como resultado, la gestión de información es más eficiente, transparente y ordenada.
